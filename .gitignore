@@ -1,0 +1,5 @@
+node_modules/
+db-lokal/
+uploads/*
+!uploads/.gitkeep
+.env

@@ -1,0 +1,86 @@
+{
+  "contoh-01.jpg": {
+    "alamat": "Jl. Raya Menganti",
+    "lokasi": "Jalan Gunung Sahari, Jakarta, 2007",
+    "pembuat": "Fridus Steijlen",
+    "lisensi": "CC BY 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Ondergelopen_straat_(Gunung_Sahari)_te_Jakarta,_KITLV_160433.tiff"
+  },
+  "contoh-02.jpg": {
+    "alamat": "Jl. Tanjungsari",
+    "lokasi": "Jalan Gunung Sahari, Jakarta, 2007",
+    "pembuat": "Fridus Steijlen",
+    "lisensi": "CC BY 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Ondergelopen_straat_(Gunung_Sahari)_te_Jakarta,_KITLV_160432.tiff"
+  },
+  "contoh-03.jpg": {
+    "alamat": "Jl. Rungkut Madya",
+    "lokasi": "Jakarta, 2002",
+    "pembuat": "Hullie",
+    "lisensi": "CC BY-SA 3.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Jakarta_overstroming_2002.JPG"
+  },
+  "contoh-04.jpg": {
+    "alamat": "Jl. Mayjen Sungkono",
+    "lokasi": "Jalan Ahmad Yani, Banjarmasin, 2021",
+    "pembuat": "Muhammad Ramadhana",
+    "lisensi": "CC BY-SA 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Kota_Banjarmasin_saat_banjir_Kalsel_2021.jpg"
+  },
+  "contoh-05.jpg": {
+    "alamat": "Jl. Dukuh Kupang",
+    "lokasi": "Jalan Raya Bintara, 2020",
+    "pembuat": "Fikri RA",
+    "lisensi": "CC BY 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Floods_in_Raya_Bintara_Rd._(1_January_2020).jpg"
+  },
+  "contoh-06.jpg": {
+    "alamat": "Jl. Kalijudan",
+    "lokasi": "lokasi tidak disebutkan",
+    "pembuat": "Yopee saturdae",
+    "lisensi": "CC BY-SA 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Banjirjpg_01.jpg"
+  },
+  "contoh-07.jpg": {
+    "alamat": "Jl. Banyu Urip",
+    "lokasi": "Dayeuhkolot, Bandung, 2024",
+    "pembuat": "NFarras",
+    "lisensi": "CC BY-SA 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Flood_in_Dayeukolot_(2024).jpg"
+  },
+  "contoh-08.jpg": {
+    "alamat": "Depan gang",
+    "lokasi": "Bandung Utara",
+    "pembuat": "Yopee saturdae",
+    "lisensi": "CC BY-SA 3.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Melintas_Genangan_air_banjir.jpg"
+  },
+  "contoh-09.jpg": {
+    "alamat": "Jl. Margomulyo",
+    "lokasi": "Jakarta, 2013",
+    "pembuat": "VOA Indonesian Service",
+    "lisensi": "domain publik",
+    "sumber": "https://commons.wikimedia.org/wiki/File:VOA_A_car_tries_to_drive_through_Jakarta%27s_flooded_streets.jpg"
+  },
+  "contoh-10.jpg": {
+    "alamat": "Jl. Raya Benowo",
+    "lokasi": "Gorontalo, 2024",
+    "pembuat": "Sandy Syafrudin Nina",
+    "lisensi": "CC BY 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Akses_jalan_kampung_yang_terendam_banjir_Gorontalo_2024.jpg"
+  },
+  "contoh-11.jpg": {
+    "alamat": "Jl. Medokan Asri",
+    "lokasi": "Tanjung Duren, Jakarta, 2020",
+    "pembuat": "Cun Cun",
+    "lisensi": "CC BY-SA 4.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Banjir_Jakarta_Perumahan_di_Tanjung_Duren_1_Januari_2020.jpg"
+  },
+  "contoh-12.jpg": {
+    "alamat": "Jl. Raya Lidah Wetan",
+    "lokasi": "Bandung Utara",
+    "pembuat": "Yopee saturdae",
+    "lisensi": "CC BY-SA 3.0",
+    "sumber": "https://commons.wikimedia.org/wiki/File:Melintas_Genangan_air_banjir_3.jpg"
+  }
+}
